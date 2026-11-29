@@ -1,6 +1,5 @@
 <root>
-    <artist>
-        <name>underscores</name>
+    <artist id="underscores">
         <item>
             <name>Ur not really 'bout it</name>
             <artist>underscores</artist>
