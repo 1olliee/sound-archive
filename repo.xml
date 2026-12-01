@@ -1,5 +1,5 @@
 <root>
-    <artist id="underscores">
+    <musician id="underscores">
         <item>
             <name>Ur not really 'bout it</name>
             <artist>underscores</artist>
@@ -60,5 +60,5 @@
             <thumbnail>underscores/The world almanac for kids 2003/thumbnail.jpg</thumbnail>
             <sound>underscores/The world almanac for kids 2003/song.m4a</sound>
         </item>
-    </artist>
+    </musician>
 </root>
